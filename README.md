@@ -7,7 +7,7 @@ Teşvik robotu ve ihracatçı rehberi prototipi. Tüm site tek bir dosyada: `ind
 | Dosya | Ne işe yarar |
 | --- | --- |
 | `index.html` | Sitenin kendisi. Three.js ve yazı tipleri internetten (CDN) yüklenir, başka kurulum gerekmez. |
-| `tesvik_data.json` | 70 teşvik programının ham verisi (oran, limit, şart, kaynak). Site bu dosyayı okumaz; veriyi kontrol ve güncelleme için tutuyoruz. |
+| `tesvik_data.json` | 123 teşvik programının ham verisi (oran, limit, şart, kaynak). Site bu dosyayı okumaz; veriyi kontrol ve güncelleme için tutuyoruz. |
 | `.nojekyll` | GitHub Pages'in dosyaları olduğu gibi yayınlamasını sağlar. |
 
 ## GitHub Pages ile yayınlama
@@ -27,7 +27,9 @@ Pages ayarlarında **Custom domain** kutusuna alan adını yaz (örn. `menshe.co
 
 ## Bilmen gerekenler
 
-- Bu bir **prototip**. Üyelik, ödeme, giriş ve formlar tarayıcıda (localStorage) çalışır; sunucuya bir şey gönderilmez. Üstteki "Prototip görünümü" şeridi paketleri denemek içindir, canlıya çıkmadan kaldırılmalı.
+- Bu bir **prototip**. Üyelik, ödeme, giriş ve formlar tarayıcıda (localStorage) çalışır; sunucuya bir şey gönderilmez. Fiyatlar sayfasında paket düğmesine basan herkes ödeme yapmadan o pakete geçer.
 - Gerçek üyelik ve ödeme için bir arka uç gerekir (örn. Supabase + iyzico/PayTR).
-- İhracatçı rehberindeki firmalar örnek veridir.
-- Teşvik verisi 14 Aralık 2026'da derlendi. Oran ve limitler her yıl değişir; muhasebeci kontrolü için ayrıca bir kontrol tablosu var.
+- İhracatçı rehberindeki 715 firma TİM'in 2025 ihracat listesinden alındı. Siteyi satışa açmadan önce bu verinin kullanım iznini kontrol et.
+- "Firmanı ekle" formu ve onay ekranı GitHub Pages'te çalışmaz, bunun için ayrı bir sunucu gerekir.
+- Danışmanlar gerçek kişi değildir, örnek kayıtlardır.
+- Teşvik verisi en son 25 Aralık 2026'da güncellendi. Her programın kontrol tarihi `tesvik_data.json` içinde yazar. Oran ve limitler her yıl değişir; muhasebeci kontrolü için ayrıca bir kontrol tablosu var.

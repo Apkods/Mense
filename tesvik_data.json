@@ -3,301 +3,337 @@
   "id": "kosgeb-gdp",
   "ad": "Girişimci Destek Programı – İş Geliştirme Desteği",
   "kurum": "KOSGEB",
+  "kat": "Kredi ve finansman",
   "tur": "Geri ödemeli (faizsiz)",
-  "oran": "Geri ödemeli destek, faiz ve komisyon yok",
+  "oran": "Giderlerin %80'i; geri ödemeli, faiz ve komisyon yok",
   "limit": "2.250.000 TL; genç, kadın, engelli, gazi veya şehit yakını girişimciye +250.000 TL",
   "sart": "KOBİ; iş geliştirme desteğine kuruluştan itibaren 3 yıl içinde başvurulur; imalat, telekomünikasyon, bilgisayar programlama, bilişim altyapısı, danışmanlık ve ilgili alanlar",
-  "takvim": "Dönemsel çağrı (2026'da 3 çağrı açıldı; program 12 Ekim 2026'da yenilendi)",
-  "kaynak": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/Giri%C5%9Fimcilik/2026/2026.05.04/GDP_Yo%CC%88nergesi_(12).pdf",
-  "kaynak2": "https://www.posta.com.tr/ekonomi/isini-gelistirmek-isteyene-2-5-milyonluk-destek-3050740",
-  "guven": "Resmi + haber",
-  "kat": "Kredi ve finansman",
-  "iller": null
+  "takvim": "2026'nın son dönemi 31 Ekim'de kapandı; 2027'nin ilk dönemi henüz açıklanmadı",
+  "kaynak": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9499/girisimci-destek-programi-yenilendi-girisimcilere-yeni-destek-modeli",
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": true
+ },
+ {
+  "id": "k-iskurma",
+  "ad": "Girişimci Destek Programı – İş Kurma Desteği",
+  "kurum": "KOSGEB",
+  "kat": "Hibe",
+  "tur": "Hibe",
+  "oran": "Geri ödemesiz",
+  "limit": "8 brüt asgari ücrete kadar",
+  "sart": "Son bir yıl içinde kurulmuş işletme; kurucu genç, kadın, engelli, gazi veya birinci derece şehit yakını. 16 Aralık 2024'ten sonra kurulanlar 31 Aralık 2026'ya kadar başvurabilir",
+  "takvim": "Sürekli",
+  "kaynak": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9499/girisimci-destek-programi-yenilendi-girisimcilere-yeni-destek-modeli",
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "kosgeb-kapasite",
   "ad": "Kapasite Geliştirme Destek Programı",
   "kurum": "KOSGEB",
+  "kat": "Kredi ve finansman",
   "tur": "Faiz desteği + KGF kefaleti",
   "oran": "36 ay vadeli kredide 20 puan faiz/kâr payı desteği",
-  "limit": "Destek üst limiti 30 milyon TL'ye çıkarıldı (2026)",
+  "limit": "Kredi üst limiti 20 milyon TL; savunma, havacılık ve uzay tedarikçilerinde 30 milyon TL",
   "sart": "KOSGEB'e kayıtlı KOBİ; imalat (NACE C) ve 61-62-63-72 kodlu bilişim/AR-GE faaliyetleri",
-  "takvim": "2026'da üç dönem açıldı; son dönem 22 Ağustos–15 Eylül 2026",
-  "kaynak": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/KAPAS%C4%B0TE%20GEL%C4%B0ST%C4%B0RME/2026/2026.08.21/00-Kapasite_Gelis%CC%A7tirme_Destek_Program%C4%B1_Yo%CC%88nergesi.pdf",
-  "kaynak2": "https://www.milliyet.com.tr/haber/7605977/",
-  "guven": "Resmi + haber",
+  "takvim": "2026'nın son dönemi 15 Eylül'de kapandı; 2027 dönemi henüz açıklanmadı",
+  "kaynak": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9467/kobilerin-buyumesine-guclu-destek-yeni-basvuru-donemi-basladi",
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": true
+ },
+ {
+  "id": "k-dijital",
+  "ad": "KOBİ Dijital Dönüşüm Destek Programı",
+  "kurum": "KOSGEB",
   "kat": "Kredi ve finansman",
-  "iller": null
+  "tur": "Faiz desteği",
+  "oran": "36 aya kadar vadeli yatırım kredisinde 20 puan faiz desteği, geri ödemesiz",
+  "limit": "1–20 milyon TL arası kredi",
+  "sart": "İmalat sektöründe küçük veya orta ölçekli işletme (mikro işletme başvuramaz); onaylı dijital dönüşüm ya da olgunluk raporu",
+  "takvim": "Sürekli (dönem ilan edilmemiş)",
+  "kaynak": "https://youplusconsulting.com/destekler/kosgeb/dijital-donusum/",
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "kosgeb-kuresel",
   "ad": "Küresel Rekabetçilik Destek Programı",
   "kurum": "KOSGEB",
+  "kat": "Kredi ve finansman",
   "tur": "Faiz desteği",
   "oran": "20 puan finansman desteği",
-  "limit": "75 milyon TL'ye kadar kredi",
+  "limit": "30–75 milyon TL arası kredi",
   "sart": "Hızlı büyüyen ve ihracatını artıran, AR-GE yatırımını artıran KOBİ'ler; yüksek teknolojide orta ölçekli işletmeler; Öncelikli Ürün Listesi veya Turcorn 100",
-  "takvim": "2026 1. dönem: 7–30 Eylül 2026",
+  "takvim": "2026'nın 1. dönemi 30 Eylül'de kapandı; yeni dönem henüz açıklanmadı",
   "kaynak": "https://www.alomaliye.com/2026/09/15/kobilere-75-milyon-tllik-kuresel-rekabet-destegi/amp/",
-  "kaynak2": "https://www.borsagundem.com.tr/kobilere-yeni-destek-paketi-75-milyon-tlye-kadar-kredi-imkani",
-  "guven": "Haber",
-  "kat": "Kredi ve finansman",
-  "iller": null
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": true
  },
  {
   "id": "kosgeb-yesil",
   "ad": "Yeşil Sanayi Destek Programı",
   "kurum": "KOSGEB",
-  "tur": "Geri ödemeli",
-  "oran": "Geri ödemeli, ödemesiz dönemli",
-  "limit": "Çatı GES yatırımı 14 milyon TL; temiz ve döngüsel ekonomi projeleri 4 milyon TL",
-  "sart": "Sanayi KOBİ'leri; GES veya kaynak verimliliği projesi",
-  "takvim": "Proje teklif çağrısıyla",
-  "kaynak": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/YE%C5%9E%C4%B0L%20SANAY%C4%B0%20DP/2026/Yes%CC%A7il_Sanayi_Destek_Program%C4%B1_Yo%CC%88nergesi_.pdf",
-  "kaynak2": "https://www.milliyet.com.tr/milliyet-executive/dongusel-ekonomi-ve-gunes-enerjisine-bol-bol-destek-7108586",
-  "guven": "Resmi + haber",
   "kat": "Kredi ve finansman",
-  "iller": null
+  "tur": "Geri ödemeli",
+  "oran": "Temiz ve döngüsel ekonomi projelerinde %70, geri ödemeli",
+  "limit": "Temiz ve döngüsel ekonomi projelerinde 7 milyon TL",
+  "sart": "Sanayi KOBİ'leri; GES veya kaynak verimliliği projesi",
+  "takvim": "Ön başvuru 9 Aralık 2026'da kapandı. Ön başvurusu kabul edilenler projesini 31 Ocak 2027'ye kadar sunar; yeni çağrı henüz açıklanmadı",
+  "kaynak": "https://nexteradanismanlik.com/acik-hibe-programlari/",
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": true
  },
  {
   "id": "tubitak-1501",
   "ad": "1501 Sanayi Ar-Ge Destek Programı",
   "kurum": "TÜBİTAK TEYDEB",
+  "kat": "Hibe",
   "tur": "Hibe",
   "oran": "İlk 5 desteklenen projede %75, 6. projeden itibaren %60",
   "limit": "Proje başına en fazla 20 milyon TL hibe",
   "sart": "KOBİ ölçeğinde sermaye şirketi; AR-GE projesi",
-  "takvim": "Her yıl Ocak ve Temmuz'da çağrı; 2026-2 çağrısı 26 Ekim 2026'da kapandı",
+  "takvim": "2026-2 çağrısı 26 Ekim 2026'da kapandı; her yıl Ocak ve Temmuz'da yeni çağrı açılır",
   "kaynak": "https://tubitak.gov.tr/tr/duyuru/1501-sanayi-ar-ge-destek-programi-ve-1507-kobi-ar-ge-baslangic-destek-programi-2026-yili-2-cagrilari-acildi",
-  "kaynak2": "",
-  "guven": "Resmi",
-  "kat": "Hibe",
-  "iller": null
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": true
  },
  {
   "id": "tubitak-1507",
   "ad": "1507 KOBİ Ar-Ge Başlangıç Destek Programı",
   "kurum": "TÜBİTAK TEYDEB",
-  "tur": "Hibe",
-  "oran": "Uygulama esaslarına göre (çağrı metninde yazmıyor)",
-  "limit": "Uygulama esaslarına göre",
-  "sart": "KOBİ ölçeğinde sermaye şirketi; ilk AR-GE projeleri için",
-  "takvim": "Her yıl Ocak ve Temmuz'da çağrı; 2026-2 çağrısı 11 Kasım 2026'da kapandı",
-  "kaynak": "https://tubitak.gov.tr/sites/default/files/2026-07/1507_KOBI_Ar-Ge_Baslangic_Destek_Programlari_2026-2_Proje_Cagri_Metni_13.07.2026_v2.pdf",
-  "kaynak2": "",
-  "guven": "Resmi",
   "kat": "Hibe",
-  "iller": null
+  "tur": "Hibe",
+  "oran": "%75 hibe",
+  "limit": "Proje bütçesi en fazla 3,5 milyon TL; süre en fazla 18 ay",
+  "sart": "KOBİ ölçeğinde sermaye şirketi; ilk AR-GE projeleri için",
+  "takvim": "2026-2 çağrısı 11 Kasım 2026'da kapandı; her yıl Ocak ve Temmuz'da yeni çağrı açılır",
+  "kaynak": "https://www.techinside.com/tubitak-1507-kobi-ar-ge-destegi/",
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": true
  },
  {
   "id": "tubitak-1832",
   "ad": "1832 Sanayide Yeşil Dönüşüm Çağrısı",
   "kurum": "TÜBİTAK TEYDEB",
+  "kat": "Hibe",
   "tur": "Geri ödemeli + hibe",
   "oran": "Geri ödemeli destek: büyük ölçekli %70, KOBİ %80, deprem bölgesindeki KOBİ %90; geri ödeme proje bitiminden 1 yıl sonra",
   "limit": "Çağrı duyurusuna göre",
   "sart": "Sanayi kuruluşları; yeşil dönüşüm AR-GE projeleri (Dünya Bankası Yeşil Sanayi Projesi kapsamında)",
-  "takvim": "2026-3 çağrısı ilan edildi",
-  "kaynak": "https://tubitak.gov.tr/sites/default/files/2026-09/1832_2026-2_Cagri_Duyurusu_revize_1.pdf",
-  "kaynak2": "https://tubitak.gov.tr/tr/destekler/destek/sanayi/ulusal-destek-programlari/cagri-1832-sanayide-yesil-donusum-2026-2-cagrisi-basvuruya-acildi",
-  "guven": "Resmi",
-  "kat": "Hibe",
-  "iller": null
+  "takvim": "Açık: 2026-3 çağrısı, son başvuru 11 Ocak 2027 saat 23.59",
+  "kaynak": "https://tubitak.gov.tr/tr/destekler/destek/sanayi/ulusal-destek-programlari/cagri-1832-sanayide-yesil-donusum-2026-3-cagrisi-basvuruya-acildi",
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "yatirim-tesvik",
   "ad": "Yatırım Teşvik Belgesi (Hedef ve Öncelikli Yatırımlar)",
   "kurum": "Sanayi ve Teknoloji Bakanlığı",
+  "kat": "Vergi ve gümrük",
   "tur": "Vergi ve SGK desteği",
   "oran": "Gümrük vergisi muafiyeti, KDV istisnası, vergi indirimi, SGK işveren hissesi desteği; bölgeye göre faiz/kâr payı desteği",
   "limit": "Asgari sabit yatırım 2026: 1. ve 2. bölgede 15,1 milyon TL, diğer bölgelerde 7,5 milyon TL",
   "sart": "Belge başvurusundan önce yapılan harcamalar kapsama alınmaz; başvuru E-TUYS üzerinden",
   "takvim": "Sürekli",
   "kaynak": "https://www.lexpera.com.tr/mevzuat/cumhurbaskani-kararlari/yatirimlarda-devlet-yardimlari-hakkinda-karar-9903",
-  "kaynak2": "https://sanayigazetesi.com.tr/?p=210641",
-  "guven": "Resmi + haber",
-  "kat": "Vergi ve gümrük",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
+ },
+ {
+  "id": "ofb-ytak",
+  "ad": "Öncelikli Finansman Belgesi ve YTAK Kredisi",
+  "kurum": "Sanayi ve Teknoloji Bakanlığı · TCMB",
+  "kat": "Kredi ve finansman",
+  "tur": "Yatırım kredisi",
+  "oran": "Yatırım tutarının %50'sine kadar kredi",
+  "limit": "1 milyar TL",
+  "sart": "İmalata yönelik yatırım teşvik belgesi; AR-GE dahil en az 100 milyon TL yatırım; Bakanlık değerlendirmesinde en az 50 puan",
+  "takvim": "Açık; önce Bakanlıktan belge, sonra aracı bankaya başvuru",
+  "kaynak": "https://baskentgazete.com.tr/sanayicilere-1-milyar-tlye-kadar-yatirim-kredisi-basvurular-basladi",
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "tb-fuar",
   "ad": "Yurt Dışı Fuar Katılım Desteği",
   "kurum": "T.C. Ticaret Bakanlığı",
+  "kat": "Hibe",
   "tur": "Hibe",
   "oran": "%50; hedef ülkede %70, hedef ülke ve hedef sektörde %75",
   "limit": "Fuar başına 2026: genel 738.563 TL, sektörel 1.231.848 TL, prestijli 3.698.274 TL",
   "sart": "İhracatçı birliği üyesi şirket veya üretici; yılda en fazla 5 fuar",
   "takvim": "Sürekli (fuardan sonra belirli süre içinde başvuru)",
   "kaynak": "https://ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karar-destek-ust-limitleri",
-  "kaynak2": "https://www.salcan.com.tr/yurtdisi-yurtici-fuar-destekleri/",
-  "guven": "Resmi + ikincil",
-  "kat": "Hibe",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "tb-pazara-giris-belge",
   "ad": "Pazara Giriş Belgesi Desteği",
   "kurum": "T.C. Ticaret Bakanlığı",
+  "kat": "Hibe",
   "tur": "Hibe",
   "oran": "%50",
   "limit": "Şirket başına yıllık 19.728.672 TL (2026)",
   "sart": "CE, ISO, FDA gibi kalite ve uygunluk belgeleri, ruhsat ve kayıt giderleri",
   "takvim": "Sürekli",
   "kaynak": "https://www.lexpera.com.tr/mevzuat/cumhurbaskani-kararlari/ihracat-destekleri-hakkinda-karar-5973",
-  "kaynak2": "https://bankateklifi.com/kobi-rehberi/kobiler-icin-devlet-ihracat-destekleri-rehberi",
-  "guven": "Resmi + ikincil",
-  "kat": "Hibe",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "tb-pazar-arastirma",
   "ad": "Yurt Dışı Pazar Araştırması Desteği",
   "kurum": "T.C. Ticaret Bakanlığı",
+  "kat": "Hibe",
   "tur": "Hibe",
   "oran": "%50",
   "limit": "Faaliyet başına 490.559 TL (2026); yılda en fazla 5, toplamda 20 faaliyet",
   "sart": "Yurt dışı pazar araştırması için ulaşım ve konaklama giderleri",
   "takvim": "Sürekli",
   "kaynak": "https://bankateklifi.com/kobi-rehberi/kobiler-icin-devlet-ihracat-destekleri-rehberi",
-  "kaynak2": "",
-  "guven": "İkincil",
-  "kat": "Hibe",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "tb-pazara-giris-proje",
   "ad": "Pazara Giriş Projesi Hazırlama Desteği",
   "kurum": "T.C. Ticaret Bakanlığı",
+  "kat": "Hibe",
   "tur": "Hibe",
   "oran": "%50",
   "limit": "Proje başına 983.843 TL (2026); en fazla 2 proje",
   "sart": "Yeni pazara girmek için danışmanlık ve rapor giderleri",
   "takvim": "Sürekli",
   "kaynak": "https://bankateklifi.com/kobi-rehberi/kobiler-icin-devlet-ihracat-destekleri-rehberi",
-  "kaynak2": "",
-  "guven": "İkincil",
-  "kat": "Hibe",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "tb-marka-tescil",
   "ad": "Yurt Dışı Marka Tescil Desteği",
   "kurum": "T.C. Ticaret Bakanlığı",
+  "kat": "Hibe",
   "tur": "Hibe",
   "oran": "%50; hedef ülkede %70'e kadar",
   "limit": "Yıllık 3.698.274 TL (2026); en fazla 4 yıl",
   "sart": "Markanın yurt içinde tescilli olması",
   "takvim": "Sürekli",
   "kaynak": "https://bankateklifi.com/kobi-rehberi/kobiler-icin-devlet-ihracat-destekleri-rehberi",
-  "kaynak2": "",
-  "guven": "İkincil",
-  "kat": "Hibe",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "tb-birim-kira",
   "ad": "Yurt Dışı Birim Kira Desteği",
   "kurum": "T.C. Ticaret Bakanlığı",
+  "kat": "Hibe",
   "tur": "Hibe",
   "oran": "%50; hedef ülkede %70",
   "limit": "Birim başına yıllık 9.862.972 TL (2026); ülke başına 4 yıl, en fazla 25 birim",
   "sart": "Yurt dışında ofis, mağaza, depo veya showroom; destek o ülkeye yapılan yıllık ihracatın yarısını aşamaz",
   "takvim": "Sürekli",
   "kaynak": "https://icondanismanlik.com/ihracat-tesvik-danismanligi",
-  "kaynak2": "https://www.lexpera.com.tr/mevzuat/cumhurbaskani-kararlari/ihracat-destekleri-hakkinda-karar-5973",
-  "guven": "İkincil + resmi",
-  "kat": "Hibe",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "tb-yesil-mutabakat",
   "ad": "Yeşil Mutabakat Uyum Danışmanlığı Desteği",
   "kurum": "T.C. Ticaret Bakanlığı",
+  "kat": "Hibe",
   "tur": "Hibe",
   "oran": "%50",
   "limit": "5 yıl boyunca toplam 17.640.000 TL",
   "sart": "Avrupa Yeşil Mutabakatı'na uyum için alınan danışmanlık hizmetleri",
   "takvim": "Sürekli",
   "kaynak": "https://www.paradergi.com.tr/sektorler/2026/02/09/yeni-pazarlara-acilma-zamani",
-  "kaynak2": "",
-  "guven": "Haber",
-  "kat": "Hibe",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "tb-turquality",
   "ad": "Marka Destek Programı ve TURQUALITY®",
   "kurum": "T.C. Ticaret Bakanlığı",
+  "kat": "Hibe",
   "tur": "Hibe",
   "oran": "%50; hedef ülkede %70'e kadar",
   "limit": "Yıllık toplam destek şirketin o yılki ihracatının %50'sini aşamaz",
   "sart": "Son 3 takvim yılının her birinde ihracat ve son 3 yıl ortalaması en az 5 milyon $; kendi markası",
   "takvim": "Sürekli (Genelge 30 Ekim 2026'da güncellendi)",
   "kaynak": "https://ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/marka-ve-turquality-destegi",
-  "kaynak2": "https://kpmgvergi.com/yayinlar/mali-bultenler/duyurular/marka-ve-turquality-destegine-iliskin-genelge-guncellendi/4527",
-  "guven": "Resmi + ikincil",
-  "kat": "Hibe",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "tb-urge",
   "ad": "UR-GE (Uluslararası Rekabetçiliğin Geliştirilmesi) Projeleri",
   "kurum": "T.C. Ticaret Bakanlığı · işbirliği kuruluşları",
+  "kat": "Hibe",
   "tur": "Eğitim, danışmanlık, heyet",
   "oran": "Proje bazında",
   "limit": "Projeye göre",
   "sart": "İhracatçı birliği, oda veya OSB'nin yürüttüğü küme projesine katılımcı olmak",
   "takvim": "İşbirliği kuruluşunun proje dönemine göre",
   "kaynak": "https://ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karar-destek-ust-limitleri",
-  "kaynak2": "",
-  "guven": "Resmi (ayrıntı yok)",
-  "kat": "Hibe",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "tb-eihracat",
   "ad": "E-İhracat Destekleri",
   "kurum": "T.C. Ticaret Bakanlığı",
+  "kat": "Hibe",
   "tur": "Hibe",
   "oran": "Genelde %50; hedef ülkede %70'e kadar; toplam gider %75'i aşamaz",
   "limit": "1 Ocak 2027'den itibaren yıllık toplam destek, firmanın yıllık e-ihracatının %50'si; çevrim içi mağaza desteği için önceki yıl en az 500.000 $ e-ihracat",
   "sart": "İhracatçı birliği üyeliği ve DYS kaydı; ürünün Türkiye'de üretilmiş olması",
   "takvim": "Sürekli",
   "kaynak": "https://ticaret.gov.tr/haberler/ticaret-bakanligi-e-ihracat-desteklerinin-daha-etkin-kullanilmasi-amaciyla-yeni-duzenlemeler-hayata-gecirdi",
-  "kaynak2": "https://ticaret.gov.tr/data/6447baf113b8761694f892bb/E-%C4%B0HRACAT%20DESTEKLER%C4%B0NE%20%C4%B0L%C4%B0%C5%9EK%C4%B0N%20GENELGE%2016.11.2026.pdf",
-  "guven": "Resmi",
-  "kat": "Hibe",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "tb-hizmet",
   "ad": "Hizmet İhracatı Destekleri (yazılım ve bilişim dahil)",
   "kurum": "T.C. Ticaret Bakanlığı",
+  "kat": "Hibe",
   "tur": "Hibe",
   "oran": "%50–75",
   "limit": "Destek kalemine göre",
   "sart": "Döviz kazandırıcı hizmet sektörleri; 27 Şubat 2026 tarihli 10962 sayılı Karar",
   "takvim": "Sürekli",
   "kaynak": "https://www.alomaliye.com/?p=180273",
-  "kaynak2": "https://www.haberturk.com/ankara-haberleri/40679660-hizmet-ihracatina-yenilik-destekler-yeniden-duzenlendi",
-  "guven": "Haber",
-  "kat": "Hibe",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "exim-soik",
   "ad": "Sevk Öncesi İhracat Kredisi ve Reeskont Kredileri",
   "kurum": "Türk Eximbank",
+  "kat": "Kredi ve finansman",
   "tur": "Düşük maliyetli kredi",
   "oran": "Piyasa kredisinden düşük faiz/kâr payı",
   "limit": "Bankaya ve teminata göre",
   "sart": "İhracat taahhüdü; sevk öncesi kredi aracı bankalar üzerinden kullanılır",
   "takvim": "Sürekli",
   "kaynak": "https://www.garantibbva.com.tr/tr/kobi/krediler/dis_ticaret_kredileri/eximbank_kredileri.page",
-  "kaynak2": "https://www.yatirimadestek.gov.tr/assets/upload/dosyalar/ozet_sevk_sonrasi_reeskont_kredisi.pdf",
-  "guven": "Banka + resmi",
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
+ },
+ {
+  "id": "tcmb-ddd",
+  "ad": "Döviz Dönüşüm Desteği",
+  "kurum": "TCMB (bankanız üzerinden)",
   "kat": "Kredi ve finansman",
-  "iller": null
+  "tur": "Nakdi destek",
+  "oran": "Satılan dövizin TL karşılığının %3'ü (31 Ocak 2027'ye kadar), sonrasında %2",
+  "limit": "Firma başına yıllık 100 milyon TL",
+  "sart": "Yurt dışı kaynaklı dövizi Merkez Bankasına satmak; döviz pozisyonu oranının %10'u aşmaması",
+  "takvim": "Sürekli; %3 oranı 31 Ocak 2027'de bitiyor",
+  "kaynak": "https://www.bdturkey.com/doviz-donusum-destegi-beklentilerin-gerisinde-kaldi",
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "tb-tanitim",
@@ -310,9 +346,8 @@
   "sart": "Yurt dışında reklam, tanıtım ve pazarlama giderleri; destek o ülkeye yapılan ihracatın yarısını aşamaz",
   "takvim": "Sürekli",
   "kaynak": "https://suidea.com.tr/hizmetler/ihracat-destekleri/",
-  "kaynak2": "",
-  "guven": "İkincil",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "tb-tedarik",
@@ -325,9 +360,8 @@
   "sart": "Küresel tedarik zincirine girmek için gereken belge, test ve danışmanlık giderleri",
   "takvim": "Sürekli",
   "kaynak": "https://www.4kyonetim.com.tr/ticaret-bakanligi-ihracat-destekleri/",
-  "kaynak2": "",
-  "guven": "İkincil",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "tb-tasarim",
@@ -340,9 +374,8 @@
   "sart": "Tasarım ofisi kurma, tasarımcı istihdamı ve tasarım tescili giderleri",
   "takvim": "Sürekli",
   "kaynak": "https://www.4kyonetim.com.tr/ticaret-bakanligi-ihracat-destekleri/",
-  "kaynak2": "",
-  "guven": "İkincil",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "tb-sirket-alim",
@@ -355,9 +388,8 @@
   "sart": "Yurt dışında yerleşik şirket veya marka satın alan Türk şirketleri",
   "takvim": "Sürekli",
   "kaynak": "https://www.bloomberght.com/ihracat-desteklerinde-ust-limitler-guncellendi-3771245",
-  "kaynak2": "https://www.lexpera.com.tr/mevzuat/cumhurbaskani-kararlari/ihracat-destekleri-hakkinda-karar-5973",
-  "guven": "Resmi + haber",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "tb-yurtici-fuar",
@@ -370,9 +402,8 @@
   "sart": "Bakanlıkça desteklenen yurt içi uluslararası fuarlara katılım",
   "takvim": "Sürekli",
   "kaynak": "https://bankateklifi.com/kobi-rehberi/kobiler-icin-devlet-ihracat-destekleri-rehberi",
-  "kaynak2": "",
-  "guven": "İkincil",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "tb-sanal-fuar",
@@ -385,9 +416,8 @@
   "sart": "Bakanlık onaylı sanal fuarlara katılım giderleri",
   "takvim": "Sürekli",
   "kaynak": "https://bankateklifi.com/kobi-rehberi/kobiler-icin-devlet-ihracat-destekleri-rehberi",
-  "kaynak2": "",
-  "guven": "İkincil",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "tb-dfif",
@@ -400,9 +430,8 @@
   "sart": "2018/12 sayılı Tebliğ kapsamındaki tarım ve işlenmiş gıda ürünlerinin ihracatı",
   "takvim": "Sürekli",
   "kaynak": "https://ticaret.gov.tr/destekler/ihracat-destekleri",
-  "kaynak2": "",
-  "guven": "Resmi (ayrıntı yok)",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "tb-tazmin",
@@ -415,9 +444,8 @@
   "sart": "Eximbank ihracat kredi sigortası ve alıcı kredisi kullanan ihracatçılar",
   "takvim": "Sürekli",
   "kaynak": "https://ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/eximbankin-uyguladigi-faiz-orani-ile-cirr-arasindaki-farkin-desteklenmesi-ve-eximbank-ihracat-kredi-sigortasi-tazmin-destegi-ile-alici-kredisi-tazmin-destegi",
-  "kaynak2": "",
-  "guven": "Resmi",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "tb-prefinansman",
@@ -430,9 +458,8 @@
   "sart": "Ticaret Bakanlığı desteklerinin İhracatı Geliştirme A.Ş. (İGE) kefaletiyle önceden finanse edilmesi",
   "takvim": "Sürekli",
   "kaynak": "https://ticaret.gov.tr/destekler/ihracat-destekleri/prefinansman-modeli-ve-ige",
-  "kaynak2": "",
-  "guven": "Resmi",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "t-1505",
@@ -445,9 +472,8 @@
   "sart": "Üniversite veya araştırma merkezindeki bilginin ürüne dönüştürülmesi; akademik ortakla proje",
   "takvim": "Dönemsel çağrı",
   "kaynak": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari",
-  "kaynak2": "",
-  "guven": "Resmi",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "t-1509",
@@ -460,9 +486,8 @@
   "sart": "Uluslararası ortaklı (EUREKA, AB vb.) AR-GE projeleri",
   "takvim": "Dönemsel",
   "kaynak": "https://tubitak.gov.tr/sites/default/files/2026-03/EK_1509_5.3.2026_tarih_ve_908463_sayili_Baskanlik_Olur_u.pdf",
-  "kaynak2": "",
-  "guven": "Resmi",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "t-1511",
@@ -470,14 +495,13 @@
   "kurum": "TÜBİTAK TEYDEB",
   "kat": "Hibe",
   "tur": "Hibe",
-  "oran": "Çağrıya göre",
-  "limit": "Çağrıya göre",
-  "sart": "Öncelikli teknoloji alanlarında açılan çağrılara uygun projeler",
-  "takvim": "Çağrı bazlı",
-  "kaynak": "https://tubitak.gov.tr/sites/default/files/2026-11/1511_10_YK_BaskanlikOlur_u_27.11.2026_1043556_sayili_islenmis_hali.pdf",
-  "kaynak2": "",
-  "guven": "Resmi",
-  "iller": null
+  "oran": "KOBİ %75, büyük ölçekli %50",
+  "limit": "KOBİ 20 milyon TL, büyük ölçekli 40 milyon TL",
+  "sart": "Teknoloji Hamlesi çağrısına sunulan yatırımın AR-GE bölümü; çağrıdaki 192 teknoloji alanından biri; AR-GE harcaması en az 5 milyon TL",
+  "takvim": "Açık: Elektronik, Makine ve Yapay Zekâ çağrısı, ön başvuru 12 Şubat 2027'ye kadar",
+  "kaynak": "https://nexteradanismanlik.com/acik-hibe-programlari/",
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "t-1812",
@@ -490,9 +514,8 @@
   "sart": "Hızlandırma programını tamamlayan teknoloji girişimcileri; uygulayıcı kuruluş üzerinden PRODİS başvurusu",
   "takvim": "2026-2 çağrısı 30 Eylül 2026'da kapandı; 2026–2028 yatırım planına göre yeni dönemler",
   "kaynak": "https://tubitak.gov.tr/tr/duyuru/1812-yatirim-tabanli-girisimcilik-destek-programi-2026-1-tohum-oncesi-yatirim-cagrisi-basvuruya-acildi",
-  "kaynak2": "https://www.tubitak.gov.tr/tr/destekler/destek/sanayi/ulusal-destek-programlari/cagri-bigg-yatirim-programi-2026-2-cagrisi-acildi",
-  "guven": "Resmi",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": true
  },
  {
   "id": "t-1515",
@@ -505,9 +528,8 @@
   "sart": "Türkiye'de öncül AR-GE laboratuvarı kuran büyük ölçekli kuruluşlar",
   "takvim": "Dönemsel",
   "kaynak": "https://tubitak.gov.tr/tr/destekler/sanayi",
-  "kaynak2": "",
-  "guven": "Resmi",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "t-1602",
@@ -520,9 +542,8 @@
   "sart": "Ulusal ve uluslararası patent başvuruları",
   "takvim": "Sürekli",
   "kaynak": "https://tubitak.gov.tr/tr/destekler/sanayi",
-  "kaynak2": "",
-  "guven": "Resmi",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "t-1707",
@@ -533,11 +554,10 @@
   "oran": "Uygun harcamanın %40'ı müşteri kuruluşa hibe",
   "limit": "Çağrı dokümanına göre",
   "sart": "Büyük bir müşterinin siparişiyle AR-GE yapan tedarikçi KOBİ'ler",
-  "takvim": "2026'da üç çağrı açıldı",
+  "takvim": "2026-3 çağrısı 13 Kasım 2026'da kapandı; 2027 takvimi henüz açıklanmadı",
   "kaynak": "https://tubitak.gov.tr/sites/default/files/2026-11/1707_Siparis_Ar-Ge_2026-3_Cagri_Dokumani-sure_uzatimi.pdf",
-  "kaynak2": "",
-  "guven": "Resmi",
-  "iller": null
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": true
  },
  {
   "id": "t-1709",
@@ -550,9 +570,8 @@
   "sart": "En az bir Avrupalı ortakla AR-GE yapan KOBİ'ler",
   "takvim": "Yılda iki çağrı",
   "kaynak": "https://tubitak.gov.tr/tr/destekler/sanayi",
-  "kaynak2": "",
-  "guven": "Resmi",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "t-1711",
@@ -560,14 +579,13 @@
   "kurum": "TÜBİTAK TEYDEB",
   "kat": "Hibe",
   "tur": "Hibe",
-  "oran": "Çağrıya göre",
-  "limit": "Çağrıya göre",
-  "sart": "Yapay zekâ çözümü geliştiren teknoloji sağlayıcı ve kullanıcı firmalar",
-  "takvim": "2026 çağrısı açıldı",
-  "kaynak": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari",
-  "kaynak2": "",
-  "guven": "Resmi",
-  "iller": null
+  "oran": "Teknoloji sağlayıcıya %60–70 hibe",
+  "limit": "Proje bütçesi en fazla 10 milyon TL",
+  "sart": "Müşteri kuruluş, yapay zekâ geliştiren firma, üniversite ya da araştırma merkezi ve TÜBİTAK Yapay Zekâ Enstitüsü ile ortak başvuru",
+  "takvim": "2026 çağrısı 2 Ekim'de kapandı; yılda bir kez açılır",
+  "kaynak": "https://destekbulucu.com.tr/destek/tubitak-1711-yapay-zeka-ekosistem",
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": true
  },
  {
   "id": "t-1831",
@@ -578,11 +596,10 @@
   "oran": "Çağrıya göre",
   "limit": "Çağrıya göre",
   "sart": "Yeşil dönüşüm teknolojisi geliştiren işletmeler",
-  "takvim": "Açık çağrı",
+  "takvim": "Açık: 1 Ocak 2030'a kadar",
   "kaynak": "https://tubitak.gov.tr/tr/acik-cagrilar",
-  "kaynak2": "",
-  "guven": "Resmi",
-  "iller": null
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "k-isgel",
@@ -595,24 +612,8 @@
   "sart": "KOSGEB'e kayıtlı KOBİ'ler; dijitalleşme, uluslararasılaşma, verimlilik ve danışmanlık giderleri",
   "takvim": "Sürekli",
   "kaynak": "https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/%C4%B0sletme%20Gelistirme%20Destek%20Program%C4%B1/2026/I%CC%87s%CC%A7letme_Gelis%CC%A7tirme_Destek_Program%C4%B1_Uygulama_Esaslar%C4%B1_22.pdf",
-  "kaynak2": "",
-  "guven": "Resmi",
-  "iller": null
- },
- {
-  "id": "k-kobigel",
-  "ad": "KOBİGEL – KOBİ Gelişim Destek Programı",
-  "kurum": "KOSGEB",
-  "kat": "Hibe",
-  "tur": "Geri ödemesiz + geri ödemeli",
-  "oran": "Çağrıya göre",
-  "limit": "Çağrıya göre",
-  "sart": "İmalat KOBİ'leri; teknoloji ve üretim kapasitesi odaklı çağrılar",
-  "takvim": "Çağrı bazlı",
-  "kaynak": "https://sanayigazetesi.com.tr/?p=207589",
-  "kaynak2": "",
-  "guven": "Haber",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "k-hamle-rapor",
@@ -623,11 +624,10 @@
   "oran": "Rapor bedeli karşılanır",
   "limit": "KOBİ'ler için 42.500 TL",
   "sart": "Teknoloji Odaklı Sanayi Hamlesi'ne başvuran KOBİ'ler",
-  "takvim": "Hamle çağrılarına bağlı",
+  "takvim": "Açık Hamle çağrısına bağlı (ön başvuru 12 Şubat 2027'ye kadar)",
   "kaynak": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/detay_teknoloji_odakli_sanayi_hamlesi_programi.pdf",
-  "kaynak2": "",
-  "guven": "Resmi",
-  "iller": null
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "s-myo",
@@ -635,29 +635,27 @@
   "kurum": "SGK",
   "kat": "SGK ve istihdam",
   "tur": "Prim indirimi",
-  "oran": "İmalatta 5 puan (31.12.2026'ya kadar), diğer sektörlerde 2 puan",
+  "oran": "İmalatta 5 puan (31 Aralık 2027'ye kadar uzatıldı), diğer sektörlerde 2 puan",
   "limit": "Tüm sigortalılar için",
   "sart": "Özel sektör işvereni; prim ve vergi borcu olmaması",
   "takvim": "Otomatik (başvuru gerekmez)",
-  "kaynak": "https://www.alomaliye.com/2026/01/07/sgk-genelgesi-2026-1/",
-  "kaynak2": "https://www.turmob.org.tr/ekutuphane/Read/54f4fd0f-2f36-4b56-8ecd-e45e13172a57",
-  "guven": "Resmi + haber",
-  "iller": null
+  "kaynak": "https://www.aa.com.tr/tr/ekonomi/imalat-sektorundeki-isverenlerin-faydalandigi-5-puanlik-prim-indiriminin-suresi-uzatildi/4169797",
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "s-asgari",
-  "ad": "2026 Asgari Ücret Desteği",
+  "ad": "2027 Asgari Ücret Desteği",
   "kurum": "SGK",
   "kat": "SGK ve istihdam",
   "tur": "Prim desteği",
-  "oran": "Sigortalı başına günlük 42,33 TL",
-  "limit": "Aylık yaklaşık 1.270 TL",
+  "oran": "Sigortalı başına günlük yaklaşık 75,67 TL",
+  "limit": "Aylık 2.270 TL (2026'da 1.270 TL)",
   "sart": "Özel sektör; bildirimlerin zamanında yapılması",
-  "takvim": "2026 Ocak–Aralık dönemleri, başvuru gerekmez",
-  "kaynak": "https://www.alomaliye.com/2026/08/28/asgari-ucret-destegi-2026/amp/",
-  "kaynak2": "https://www.alomaliye.com/wp-content/uploads/2026/03/sgk-genelgesi-2026-8.pdf",
-  "guven": "Resmi + haber",
-  "iller": null
+  "takvim": "2027 Ocak–Aralık dönemleri, başvuru gerekmez",
+  "kaynak": "https://www.turkgun.com/ekonomi/2027-asgari-ucret-destegi-2270-tl-kimler-yararlanabilir/429365",
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "s-06111",
@@ -666,13 +664,12 @@
   "kat": "SGK ve istihdam",
   "tur": "Prim teşviki",
   "oran": "Sigorta primi işveren payının tamamı İşsizlik Sigortası Fonu'ndan",
-  "limit": "Kişinin durumuna göre 6 ile 48 ay",
+  "limit": "Kişinin durumuna göre 6 ile 54 ay",
   "sart": "18 yaş üstü kadın, 18–29 yaş erkek veya mesleki belge sahibi; son 6 ay işsiz; ilave istihdam",
-  "takvim": "Sürekli",
-  "kaynak": "https://www.alomaliye.com/2026/08/10/genc-kadin-ve-mesleki-belge-sahibi-olanlarin-istihdamina-yonelik-tesvik-2026/",
-  "kaynak2": "https://www.eleman.net/is-rehberi/guncel/iskur-dan-kadinlara-genclere-ve-mesleki-yeterlilik-belgesi-tesviki-h15693",
-  "guven": "Haber",
-  "iller": null
+  "takvim": "31 Aralık 2028'e kadar (süreyi uzatan kanun 3 Aralık 2026'da Meclis'te kabul edildi)",
+  "kaynak": "https://www.yozgathakimiyet.com.tr/yozgatta-isci-alacak-isverenler-dikkat-6111-tesviki-iki-yil-daha-uzuyor",
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "s-engelli",
@@ -685,9 +682,8 @@
   "sart": "Engelli çalışan istihdamı",
   "takvim": "Sürekli",
   "kaynak": "https://www.alomaliye.com/2026/08/04/sgk-istihdam-tesvikleri-genel-bilgi/",
-  "kaynak2": "",
-  "guven": "Haber",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "s-issizlik",
@@ -700,9 +696,8 @@
   "sart": "İşsizlik ödeneği alan kişinin işe alınması",
   "takvim": "Sürekli",
   "kaynak": "https://www.alomaliye.com/2026/08/04/sgk-istihdam-tesvikleri-genel-bilgi/",
-  "kaynak2": "",
-  "guven": "Haber",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "s-iseilkadim",
@@ -715,9 +710,8 @@
   "sart": "İŞKUR'a kayıtlı 18–25 yaş gençlerin işe alınması",
   "takvim": "Sürekli (2026)",
   "kaynak": "https://faturaport.com/blog/vergi/iskur-genc-istihdam-hamlesi-2026-6-ay-maas-18-ay-prim-destegi",
-  "kaynak2": "https://www.kariyer.net/ik-blog/?p=18912",
-  "guven": "Haber",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "s-isbasi",
@@ -730,9 +724,8 @@
   "sart": "İŞKUR'a kayıtlı işsiz; kontenjan çalışan sayısına göre",
   "takvim": "Sürekli",
   "kaynak": "https://media.iskur.gov.tr/39214/isverenler-icin-2-kirim.pdf",
-  "kaynak2": "",
-  "guven": "Resmi",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "s-coktehlike",
@@ -745,9 +738,8 @@
   "sart": "Çok tehlikeli sınıfta olup son 3 yılda ölümlü veya sürekli iş göremezlikle sonuçlanan kaza olmaması",
   "takvim": "Otomatik",
   "kaynak": "https://www.alomaliye.com/2026/08/04/sgk-istihdam-tesvikleri-genel-bilgi/",
-  "kaynak2": "",
-  "guven": "Haber",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "v-argem",
@@ -760,9 +752,8 @@
   "sart": "En az 15 tam zaman eşdeğer Ar-Ge personeli",
   "takvim": "Sürekli",
   "kaynak": "https://www.fatiharas.com/arge-merkezi-tesvikleri-5746/",
-  "kaynak2": "https://tr.andersen.com/tr/images/pdf/and_37-arge-gt-duzenlemesi.pdf",
-  "guven": "İkincil",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "v-tasarim",
@@ -775,9 +766,8 @@
   "sart": "Asgari tam zaman eşdeğer tasarım personeli şartı",
   "takvim": "Sürekli",
   "kaynak": "https://www.alomaliye.com/2026/08/14/arastirma-gelistirme-ve-tasarim-faaliyetlerine-iliskin-tesvik-2026/",
-  "kaynak2": "",
-  "guven": "Haber",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "v-tgb",
@@ -790,9 +780,8 @@
   "sart": "Teknoparkta faaliyet gösteren şirketler",
   "takvim": "Sürekli",
   "kaynak": "https://www.alomaliye.com/?p=191090",
-  "kaynak2": "",
-  "guven": "Haber",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "v-arge-indirim",
@@ -805,9 +794,8 @@
   "sart": "Ar-Ge merkezi olmadan, Bakanlıkça AR-GE projesi sayılan çalışmalar",
   "takvim": "Sürekli",
   "kaynak": "https://www.fatiharas.com/?p=14072",
-  "kaynak2": "",
-  "guven": "İkincil",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "v-hizmet",
@@ -820,9 +808,8 @@
   "sart": "Yazılım, mühendislik, mimarlık, tasarım, veri analizi, çağrı merkezi gibi yurt dışına verilen hizmetler",
   "takvim": "Beyanname dönemlerinde",
   "kaynak": "https://www.muhasebetr.com/yazarlarimiz/gokalpozturk/002/",
-  "kaynak2": "https://www.muhasebenews.com/?p=168688",
-  "guven": "Haber",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "v-dir",
@@ -835,9 +822,8 @@
   "sart": "Dahilde İşleme İzin Belgesi; süresinde ihracat taahhüdünü kapatma",
   "takvim": "Sürekli (2026/2 Tebliğ ile ek süre imkânı)",
   "kaynak": "https://ticaret.gov.tr/ihracat/mevzuat/dahilde-isleme-rejimi",
-  "kaynak2": "https://www.alomaliye.com/?p=183188",
-  "guven": "Resmi + haber",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "v-serbest",
@@ -850,9 +836,8 @@
   "sart": "Serbest bölgede faaliyet ruhsatı",
   "takvim": "Sürekli",
   "kaynak": "https://bilalalyar.av.tr/serbest-bolgeler-ve-dahilde-isleme-rejimi-2026/",
-  "kaynak2": "",
-  "guven": "İkincil",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "y-teknoloji",
@@ -861,13 +846,12 @@
   "kat": "Vergi ve gümrük",
   "tur": "Vergi + faiz + makine desteği",
   "oran": "%50 yatırıma katkı oranlı vergi indirimi, makine desteği, faiz/kâr payı desteği",
-  "limit": "Asgari yatırım tutarı çağrıda belirlenir",
-  "sart": "Orta-yüksek ve yüksek teknolojili ürün yatırımları",
-  "takvim": "Çağrı bazlı",
-  "kaynak": "https://www.muhasebetr.com/appp/yazarlarimiz/cevdet/0670/",
-  "kaynak2": "https://www.pwc.com.tr/tr/hizmetlerimiz/vergi/dolayli-vergi/bultenler/yatirim-tesvik-bultenleri/2025/9903-sayili-yatirimlarda-devlet-yardimlari-hakkindaki-karar.html",
-  "guven": "İkincil",
-  "iller": null
+  "limit": "Proje en az 40 milyon TL, yalnızca yazılımda 15 milyon TL",
+  "sart": "Türkiye'de yerleşik sermaye şirketi; orta-yüksek ve yüksek teknolojide çağrıdaki 192 teknoloji alanı ve 781 üründen biri",
+  "takvim": "Açık: Elektronik, Makine ve Yapay Zekâ çağrısı, ön başvuru 12 Şubat 2027'ye kadar (kesin başvuru 9 Nisan 2027)",
+  "kaynak": "https://mib.org.tr/teknoloji-hamlesi-programinda-makine-sanayiine-yonelik-yeni-cagri/",
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "y-stratejik",
@@ -880,9 +864,8 @@
   "sart": "Dışa bağımlılığı azaltan büyük ölçekli yatırımlar",
   "takvim": "Başvuru ve ön değerlendirme ile",
   "kaynak": "https://www.pwc.com.tr/tr/Hizmetlerimiz/vergi/dolayli-vergi/bultenler/yatırım-teşvik-bültenleri/9903-sayili-yatirimlarda-devlet-yardimlari-hakkindaki-karar.pdf",
-  "kaynak2": "",
-  "guven": "İkincil",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "y-yerel",
@@ -895,9 +878,8 @@
   "sart": "İlin potansiyeline göre kalkınma ajansınca belirlenen yatırım konuları",
   "takvim": "Çağrı bazlı",
   "kaynak": "https://www.pwc.com.tr/tr/Hizmetlerimiz/vergi/dolayli-vergi/bultenler/yatırım-teşvik-bültenleri/9903-sayili-yatirimlarda-devlet-yardimlari-hakkindaki-karar.pdf",
-  "kaynak2": "",
-  "guven": "İkincil",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "e-kviks",
@@ -910,9 +892,8 @@
   "sart": "Vadeli ihracat alacakları; aylık sevkiyat beyanı",
   "takvim": "Sürekli",
   "kaynak": "https://www.yapikredi.com.tr/kobi/dis-ticaret-finansmani/dis-ticaret-finansmani-urunleri/",
-  "kaynak2": "https://www.cnnturk.com/ekonomi/turkiye/kobi-lerin-ihracati-desteklerle-artacak-909856",
-  "guven": "Banka + haber",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "e-hazirlik",
@@ -925,9 +906,8 @@
   "sart": "İhracata hazırlanan KOBİ'ler; aracı bankalar üzerinden",
   "takvim": "Sürekli",
   "kaynak": "https://www.yapikredi.com.tr/ticari/dis-ticaret-ve-finansmani/dis-ticaret-finansmani-urunleri/",
-  "kaynak2": "",
-  "guven": "Banka",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "e-alici",
@@ -940,9 +920,8 @@
   "sart": "Yabancı alıcının Türk malı alımını finanse eden kredi; 2026'da kısa vadeli işlemler eklendi",
   "takvim": "Sürekli",
   "kaynak": "https://www.qnbinvest.com.tr/investodak/qnbarastirma/turk-eximbankin-2026-ihracat-destegi-hedefi-59-milyar-abd-dolarina-ulasti",
-  "kaynak2": "https://ticaret.gov.tr/haberler/ticaret-bakani-bolat-turk-eximbankin-alici-kredileri-programi-tanitim-toplantisinda-konustu",
-  "guven": "Resmi + haber",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "e-eihracat-kredi",
@@ -955,9 +934,8 @@
   "sart": "E-ihracat yapan firmalar; Hazine garantili, İGE kefaletli",
   "takvim": "Duyuruldu",
   "kaynak": "https://ticaret.gov.tr/haberler/ticaret-bakanligi-onculugunde-ankara-e-ihracat-zirvesi-duzenlendi",
-  "kaynak2": "",
-  "guven": "Resmi",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "kgf",
@@ -970,9 +948,22 @@
   "sart": "Teminatı yetersiz KOBİ ve KOBİ dışı işletmeler; banka aracılığıyla",
   "takvim": "Sürekli",
   "kaynak": "https://www.milliyet.com.tr/7543136",
-  "kaynak2": "https://gonentb.tobb.org.tr/docs/files/EKONOM%C4%B0K%20VER%C4%B0LER%20%C4%B0LE%20%C4%B0LG%C4%B0L%C4%B0%20YAYINLAR/KGF%20Tan%C4%B1t%C4%B1m%20Sunumu%20(Eyl.25)-19.10.2025.pdf",
-  "guven": "Haber",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
+ },
+ {
+  "id": "tobb-nefes",
+  "ad": "TOBB Nefes Kredisi",
+  "kurum": "TOBB · KGF",
+  "kat": "Kredi ve finansman",
+  "tur": "Kredi (KGF kefaletli)",
+  "oran": "Yıllık faiz 24 aya kadar %36, daha uzun vadede %34",
+  "limit": "5 milyon TL; 6 ay ödemesiz, toplam 48 aya kadar vade",
+  "sart": "TOBB'a bağlı oda veya borsa üyesi KOBİ; esnaf odası üyeliği tek başına yetmez",
+  "takvim": "3 Kasım 2026'da açıldı; son tarih açıklanmadı",
+  "kaynak": "https://www.parasut.com/blog/tobb-nefes-kredisi",
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "tr-ipard-m3",
@@ -983,11 +974,10 @@
   "oran": "%50–70",
   "limit": "Tedbire göre (Avro bazlı)",
   "sart": "Tarım ve balıkçılık ürünlerini işleyen ve pazarlayan işletmeler; 81 il",
-  "takvim": "2026 11. çağrı: 12 Haziran–20 Temmuz 2026",
+  "takvim": "11. çağrı 20 Temmuz 2026'da kapandı; yeni çağrı henüz açıklanmadı",
   "kaynak": "https://www.haberler.com/ekonomi/tkdk-dan-30-milyon-avro-butceli-ipard-iii-cagrisi-19927416-haberi/",
-  "kaynak2": "https://www.tarimorman.gov.tr/TRGM/Duyuru/679/Ipard-Iii-Programi-Kapsaminda-11-Basvuru-Cagri-Ilani-Yayimlandi",
-  "guven": "Resmi + haber",
-  "iller": null
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": true
  },
  {
   "id": "tr-ipard-m1",
@@ -998,11 +988,25 @@
   "oran": "%50–75",
   "limit": "Tedbire göre (Avro bazlı)",
   "sart": "Tarımsal üretim yapan işletmeler; başvuru sahibi 18–65 yaş",
-  "takvim": "2026 12. çağrı: 28 Temmuz–7 Eylül 2026",
+  "takvim": "12. çağrı 7 Eylül 2026'da kapandı; yeni çağrı henüz açıklanmadı",
   "kaynak": "https://www.alomaliye.com/?p=187590",
-  "kaynak2": "https://www.tkdk.gov.tr/Content/File/Duyuru/files/Bro%c5%9f%c3%bcr%20Bas%c4%b1m-08_05_2026-(1).pdf",
-  "guven": "Resmi + haber",
-  "iller": null
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": true
+ },
+ {
+  "id": "tr-ipard-m7",
+  "ad": "IPARD III – Çiftlik Faaliyetlerinin Çeşitlendirilmesi ve İş Geliştirme (M7)",
+  "kurum": "TKDK",
+  "kat": "Hibe",
+  "tur": "Hibe",
+  "oran": "%60–70",
+  "limit": "Proje başına 5.000–500.000 € uygun harcama",
+  "sart": "81 ilde, tedbirin kapsadığı kırsal yatırım konuları",
+  "takvim": "13. çağrı: 12 Ocak–12 Şubat 2027",
+  "kaynak": "https://apsisdanismanlik.com/blog/ipard-iii-13-basvuru-cagrisi/",
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": false,
+  "son_gun": "2027-02-12"
  },
  {
   "id": "tr-kkyp",
@@ -1013,11 +1017,10 @@
   "oran": "%50–70 (KDV dahil); yenilenebilir enerji ve otomasyona +%5",
   "limit": "100 bin TL ile 30 milyon TL arası projeler",
   "sart": "Kırsalda tarıma dayalı ekonomik yatırımlar",
-  "takvim": "2026 başvuruları 12 Haziran 2026'da kapandı",
+  "takvim": "2026 başvuruları 12 Haziran'da kapandı; 2027 dönemi henüz açıklanmadı",
   "kaynak": "https://www.alomaliye.com/2026/04/30/kirsal-kalkinma-yatirim-programi-2026-basvuru-donemi-basladi/",
-  "kaynak2": "https://finans.mynet.com/haber/detay/ekonomi/bakan-yumakli-kirsal-kalkinma-yatirim-programi-2026-basvuru-doneminin-basladigini-duyurdu/551093/",
-  "guven": "Resmi + haber",
-  "iller": null
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": true
  },
  {
   "id": "ab-horizon",
@@ -1030,9 +1033,8 @@
   "sart": "Türkiye programa ortak ülke; AR-GE ve yenilik projeleri, EIC Accelerator gibi KOBİ çağrıları",
   "takvim": "Çağrı bazlı",
   "kaynak": "https://www.tubitak.gov.tr/tr/destekler/girisimcilik/ulusal-destek-programlari",
-  "kaynak2": "",
-  "guven": "Genel (kontrol gerekli)",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "istihdam-koruma",
@@ -1042,12 +1044,11 @@
   "tur": "Nakdi destek + kredi",
   "oran": "Korunan her çalışan için aylık 3.500 TL'ye kadar geri ödemesiz destek",
   "limit": "Ayrıca 36 aya kadar vadeli kredi imkânı",
-  "sart": "Tekstil, giyim, deri ve mobilya imalatı; 2025 Kasım-Aralık prim gün sayısını 2026 boyunca korumak",
-  "takvim": "1 Ocak–31 Aralık 2026 dönemi; ödeme talebi en geç 31 Mart 2027",
-  "kaynak": "https://www.memurlar.net/haber/1176552/",
-  "kaynak2": "https://www.alomaliye.com/2026/03/03/istihdami-koruma-destek-programi-uygulama-yonetmeligi/",
-  "guven": "Resmi + haber",
-  "iller": null
+  "sart": "Tekstil, giyim, deri ve mobilya imalatı; çalışan sayısını dönem boyunca korumak",
+  "takvim": "Program 31 Aralık 2028'e kadar uzatıldı; 2026 başvuruları kapandı, 2027 dönemi henüz açıklanmadı",
+  "kaynak": "https://www.borsagundem.com.tr/imalat-sanayisinde-istihdam-desteginin-kapsami-degisti",
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": true
  },
  {
   "id": "halkbank-esnaf",
@@ -1060,9 +1061,8 @@
   "sart": "Esnaf ve sanatkâr siciline kayıtlı işletmeler; vergi ve SGK borcu olanlar için Ağustos 2026'da özel kolaylık getirildi",
   "takvim": "Sürekli",
   "kaynak": "https://www.dunya.com/ekonomi/esnaf-kredilerinde-faiz-destegi-degisti-oranlar-dusuruldu-haberi-837760",
-  "kaynak2": "https://www.alomaliye.com/2026/08/27/halkbank-esnaf-ve-sanatkar-kredilerinde-degisiklik-karar-sayisi-11648/",
-  "guven": "Resmi + haber",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ziraat-tarim",
@@ -1075,9 +1075,9 @@
   "sart": "Tarımsal üretim yapan gerçek ve tüzel kişiler; 2026'dan itibaren vergi/SGK borcu şartı esnetildi",
   "takvim": "31 Aralık 2026'ya kadar uzatıldı",
   "kaynak": "https://www.cnbce.com/haberler/resmi-gazetede-yayimlandi-hazine-destekli-tarim-kredileri-2026ya-uzatildi-h18982",
-  "kaynak2": "https://www.alomaliye.com/2026/02/15/ziraat-halk-ve-ziraat-katilim-bankasi-ile-tarim-kredi-kooperatifleri-isletme-kredi-ve-finansmani-degisiklikleri/",
-  "guven": "Resmi + haber",
-  "iller": null
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": false,
+  "son_gun": "2026-12-31"
  },
  {
   "id": "tarsim",
@@ -1090,9 +1090,8 @@
   "sart": "Kayıtlı tarımsal üretim; 2026 kapsam kararındaki ürün ve riskler",
   "takvim": "Ürün takvimine göre",
   "kaynak": "https://www.cnbce.com/haberler/tarsim-2026-teminatlarini-acikladi-urun-ve-risk-kapsami-genisletildi-h22261",
-  "kaynak2": "https://www.dunya.com/sektorler/tarim/yeni-riskler-ve-urunler-kapsama-alindi-haberi-810093",
-  "guven": "Resmi + haber",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "koop-des",
@@ -1103,11 +1102,10 @@
   "oran": "Proje tutarının belirli oranı; nitelikli personelde %100",
   "limit": "Nitelikli personel için kişi başı yıllık 420.000 TL, en fazla iki kişi",
   "sart": "Ticaret Bakanlığına bağlı, KOOP-BİS'e kayıtlı kooperatifler; makine-ekipman, fuar ve personel giderleri",
-  "takvim": "2026 başvuruları 13 Nisan–15 Mayıs 2026'da alındı; yeni çağrı yıllık",
+  "takvim": "2026 başvuruları 15 Mayıs'ta kapandı; her yıl yeniden açılır",
   "kaynak": "https://www.alomaliye.com/2026/04/07/koop-des-nitelikli-personel-destegi-2026da-840-bin-tlye-yukseltildi/",
-  "kaynak2": "https://esnafkoop.ticaret.gov.tr/data/6a0aff3f269de156107fde4a/Kooperatif Bülteni 2026 Nisan.pdf",
-  "guven": "Resmi + haber",
-  "iller": null
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": true
  },
  {
   "id": "vap",
@@ -1120,9 +1118,8 @@
   "sart": "EVDES kaydı, enerji yöneticisi görevlendirmesi; enerji verimliliği yatırımları",
   "takvim": "Yıl içinde sürekli",
   "kaynak": "https://www.alomaliye.com/2026/02/02/verimlilik-artirici-projelere-27-milyon-lirayi-asan-destek-enerji-verimliligi-projelerinde-yeni-destek-kriterleri/",
-  "kaynak2": "https://www.yatirimadestek.gov.tr/pdf/assets/upload/dosyalar/ozet_verimlilik_artirici_projeler.pdf",
-  "guven": "Resmi + haber",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "eka",
@@ -1135,9 +1132,8 @@
   "sart": "Programın uygunluk şartlarını sağlayan işletmeler; enerji ve karbon azaltımı taahhüdü",
   "takvim": "2026'da başladı",
   "kaynak": "https://www.alomaliye.com/2026/06/27/enerji-ve-karbon-azaltimi-destek-programi-basliyor/",
-  "kaynak2": "https://sabah.com.tr/ekonomi/enerji-faturasinin-yuzde-30unu-devlet-odeyecek-7611952",
-  "guven": "Haber",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "yerli-mali",
@@ -1150,24 +1146,8 @@
   "sart": "Yerli katkı oranı %51 ve üzeri ürünler; belge oda ve borsalardan",
   "takvim": "Sürekli",
   "kaynak": "https://www.btso.org.tr/hizmetler/tum-hizmetler/hizmet-detay/6/sanayi-ve-ticaret-islemleri/yerli-mali-belgesi-yerli-katki-oran-raporu",
-  "kaynak2": "https://hukukcularevi.com/yerli-istekli-ve-fiyat-avantaji-kamu-alimlarinda-yerlilik-4734-m-63/",
-  "guven": "İkincil",
-  "iller": null
- },
- {
-  "id": "t-1833",
-  "ad": "1833 SAYEM Yeşil Dönüşüm Çağrısı",
-  "kurum": "TÜBİTAK TEYDEB",
-  "kat": "Hibe",
-  "tur": "Geri ödemeli + hibe",
-  "oran": "Çağrıya göre",
-  "limit": "Çağrıya göre",
-  "sart": "Sanayi Yenilik Ağ Mekanizması (SAYEM) konsorsiyumları; yeşil dönüşüm Ar-Ge projeleri",
-  "takvim": "2026-1 çağrısı: 23 Şubat–23 Mart 2026",
-  "kaynak": "https://tubitak.gov.tr/tr/duyuru/1833-sayem-yesil-donusum-2026-yili-1-cagrisi-acildi",
-  "kaynak2": "",
-  "guven": "Resmi",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "digitaltr",
@@ -1180,9 +1160,8 @@
   "sart": "Türkiye'de faaliyet gösteren imalat işletmeleri; dijital olgunluk analizi, danışmanlık, test ve doğrulama",
   "takvim": "Açık çağrı",
   "kaynak": "https://ufukavrupa.org.tr/tr/haberler/digitaltr-acik-cagrisi-ile-imalat-sanayisinin-dijital-donusumune-destek",
-  "kaynak2": "https://www.btso.org.tr/en/guncel/haberler-ve-duyurular/haber-duyuru-detay/60757",
-  "guven": "Resmi + haber",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "hit30",
@@ -1195,9 +1174,8 @@
   "sart": "Çip, batarya, güneş hücresi, veri merkezi, yapay zekâ, robot, savunma gibi öncelikli yüksek teknoloji alanları",
   "takvim": "Çağrılar açık; alan dolunca kapanır",
   "kaynak": "https://www.gazetebirlik.com/ekonomi/2026-hit-30-yuksek-teknoloji-programi-nitelikli-personel-destegi-rehberi/1125824",
-  "kaynak2": "https://www.cnnturk.com/ekonomi/bakan-kacir-2030-yilina-dek-30-milyar-dolarin-uzerinde-yuksek-teknoloji-yatirimi-hayata-gecirilecek-2348682",
-  "guven": "Resmi + haber",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "turizm-belge",
@@ -1210,9 +1188,8 @@
   "sart": "Turizm yatırımı veya işletmesi belgesi; konaklamada sürdürülebilirlik belgesi şartı",
   "takvim": "Sürekli",
   "kaynak": "https://www.alomaliye.com/2026/04/21/turkiye-cevresel-ve-kulturel-surdurulebilirlik-programi-genelgesi-2026-2/",
-  "kaynak2": "https://www.alomaliye.com/2026/07/01/turizm-yatirimcilarina-kamu-tasinmazi-tahsis-sartnamesi-2026-2-yayinlandi/",
-  "guven": "Resmi + haber",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "v-ihracat-kv",
@@ -1225,9 +1202,8 @@
   "sart": "İhracat yapan kurumlar vergisi mükellefleri; kazancın ayrıştırılması",
   "takvim": "Beyanname dönemlerinde",
   "kaynak": "https://www.muhasebetr.com/yazarlarimiz/zekeriyaaslan/0395/",
-  "kaynak2": "https://www.alomaliye.com/2026/05/17/hizmet-ihracati-kazanc-ve-kurumlar-vergisi-indirimi-asgari-kurumlar-vergisi-ve-kdv-istisnasi/",
-  "guven": "İkincil",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "v-imalat-kv",
@@ -1240,9 +1216,8 @@
   "sart": "Sanayi sicil belgesi ve fiilen üretim",
   "takvim": "Beyanname dönemlerinde",
   "kaynak": "https://www.alomaliye.com/2026/10/05/imalatcilar-icin-2027de-yuzde-12-5-oranli-kurumlar-vergisine-hazirlik/",
-  "kaynak2": "https://www.ekonomist.com.tr/haberler/ihracat-kazanclarinda-indirimli-kurumlar-vergisi-81176",
-  "guven": "İkincil",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "osb-avantaj",
@@ -1255,9 +1230,8 @@
   "sart": "OSB'de imalat yatırımı; arsa tahsisi Sanayi Bölgeleri Atlası üzerinden",
   "takvim": "Dönemsel arsa tahsis duyuruları",
   "kaynak": "https://sanayigazetesi.com.tr/?p=210377",
-  "kaynak2": "https://www.steelradar.com/en/osb-lerde-bedelsiz-arsa-tahsisinin-kapsami-genisletildi-69058/",
-  "guven": "İkincil",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "sgk-yatirim",
@@ -1270,9 +1244,8 @@
   "sart": "Yatırım teşvik belgesi ve tamamlama vizesi; belge kapsamındaki ilave istihdam",
   "takvim": "Belge süresince",
   "kaynak": "https://www.haberturk.com/tesvikli-yatirima-prim-destegi-3856553-ekonomi",
-  "kaynak2": "https://www.alomaliye.com/2026/08/24/yatirimlarda-devlet-yardimlari-uyarinca-uygulanan-tesvik-2026/",
-  "guven": "Resmi + haber",
-  "iller": null
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "deprem-6bolge",
@@ -1285,18 +1258,9 @@
   "sart": "Kararda sayılan, depremden hasar gören ilçelerde yatırım teşvik belgesi",
   "takvim": "Yeni başvurular 31 Aralık 2026'ya kadar",
   "kaynak": "https://www.alomaliye.com/2026/11/10/deprem-ve-cazibe-merkezleri-tesviklerinde-basvuru-suresi-doluyor/",
-  "kaynak2": "https://www.trthaber.com/haber/ekonomi/deprem-bolgesi-cazibe-merkezi-kapsamina-alindi-758873.html",
-  "guven": "Resmi + haber",
-  "iller": [
-   "Adıyaman",
-   "Elazığ",
-   "Hatay",
-   "Kahramanmaraş",
-   "Kilis",
-   "Malatya",
-   "Osmaniye",
-   "Sivas"
-  ]
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": false,
+  "son_gun": "2026-12-31"
  },
  {
   "id": "ant-ika-td",
@@ -1309,13 +1273,9 @@
   "sart": "Gaziantep, Adıyaman ve Kilis'te yöresel ürün, coğrafi işaret ve yerel değerlerin ticarileştirilmesi",
   "takvim": "Son başvuru 31 Aralık 2026, saat 17.00 (KAYS)",
   "kaynak": "https://gunebakisgazetesi.com/haber/29133181/adiyaman-gaziantep-ve-kiliste-yerel-urunlere-teknik-destek",
-  "kaynak2": "https://www.isikgazetesi.com/haber/29328040/adiyamanda-yerel-degerler-icin-10-milyon-tllik-destek-son-basvuru-tarihi-aciklandi",
-  "guven": "Haber (ajans duyurusu)",
-  "iller": [
-   "Gaziantep",
-   "Adıyaman",
-   "Kilis"
-  ]
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": false,
+  "son_gun": "2026-12-31"
  },
  {
   "id": "ant-ykh",
@@ -1328,11 +1288,8 @@
   "sart": "2026 Gaziantep konuları: sektörlere yönelik yüksek nitelikli girdi üretimi, orta-yüksek teknoloji makine ve mekanik sistemler, teknik tekstil ve fonksiyonel kumaş",
   "takvim": "2026 başvuruları 15 Mayıs 2026'da kapandı; konular her Ocak güncellenir",
   "kaynak": "https://www.ekonomim.com/ekonomi/bakan-kacir-yatirimlara-yuzde-50-vergi-indirimi-ve-finansman-destegi-sagliyoruz-haberi-897639",
-  "kaynak2": "https://www.alomaliye.com/2026/05/07/2026-yerel-kalkinma-hamlesi-tesvik-programi-yatirim-konulari-guncellendi/",
-  "guven": "Resmi + haber",
-  "iller": [
-   "Gaziantep"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": true
  },
  {
   "id": "ant-deprem",
@@ -1345,11 +1302,9 @@
   "sart": "Gaziantep'in depremden etkilenen Araban, İslahiye ve Nurdağı ilçelerinde yatırım teşvik belgeli yatırım",
   "takvim": "Yeni başvurular 31 Aralık 2026'ya kadar",
   "kaynak": "https://bigpara.hurriyet.com.tr/kobi/tesvik-haberleri/bakan-kacir-590-milyon-dolari-kobilerin-hizmetine-sunduk_ID1479677/",
-  "kaynak2": "https://www.alomaliye.com/2026/11/10/deprem-ve-cazibe-merkezleri-tesviklerinde-basvuru-suresi-doluyor/",
-  "guven": "Resmi + haber",
-  "iller": [
-   "Gaziantep"
-  ]
+  "son_kontrol": "25.12.2026",
+  "su_an_kapali": false,
+  "son_gun": "2026-12-31"
  },
  {
   "id": "ant-gasbas",
@@ -1362,11 +1317,8 @@
   "sart": "Serbest bölge faaliyet ruhsatı; Gaziantep OSB'ye komşu",
   "takvim": "Sürekli",
   "kaynak": "https://www.muhasebetr.com/yazarlarimiz/zekeriyaaslan/0392/",
-  "kaynak2": "https://vergimerkezi.com.tr/serbest-bolgeler-rehberi-turleri-ve-avantajlari/",
-  "guven": "İkincil",
-  "iller": [
-   "Gaziantep"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ant-teknopark",
@@ -1379,11 +1331,8 @@
   "sart": "Ar-Ge ya da yazılım projesi kabul edilen şirketler",
   "takvim": "Sürekli başvuru",
   "kaynak": "https://ankaraka.org.tr/sites/default/files/article-documents/tgb-teknoloji-gelistirme-bolgeleri-sunumu_0.pdf",
-  "kaynak2": "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/gaziantep-teknopark%C4%B1n-ara%C5%9Ft%C4%B1rma-ve-teknoloji-altyap%C4%B1s%C4%B1n%C4%B1n-geli%C5%9Ftirilmesi_tr",
-  "guven": "Resmi",
-  "iller": [
-   "Gaziantep"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ant-osb",
@@ -1396,11 +1345,8 @@
   "sart": "Nizip 2. OSB'de ön tahsis süreci başladı; İslahiye 2. OSB alanı genişletildi; Ayakkabı İhtisas OSB Oğuzeli'nde",
   "takvim": "OSB duyurularına göre",
   "kaynak": "https://sanayigazetesi.com.tr/?p=220955",
-  "kaynak2": "https://sanayigazetesi.com.tr/?p=36287",
-  "guven": "Haber",
-  "iller": [
-   "Gaziantep"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ant-urge",
@@ -1413,11 +1359,8 @@
   "sart": "GSO üyesi, ilgili kümeye katılan firmalar; ihtiyaç analizi, yurt dışı pazarlama, alım heyeti",
   "takvim": "Küme dönemlerine göre",
   "kaynak": "https://www.ekonomigazetesi.com/sehirler/gso-gaziantep-gida-kumesinden-new-yorkta-onemli-temaslar-82468",
-  "kaynak2": "https://www.ekonomigazetesi.com/sehirler/gso-gaziantep-ayakkabi-kumesi-139-canton-fuarinda-onemli-temaslarda-bulundu-78754",
-  "guven": "Haber",
-  "iller": [
-   "Gaziantep"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-istanbul-kalkinma-ajansi",
@@ -1430,11 +1373,8 @@
   "sart": "İstanbul ilinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://www.istka.org.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "İstanbul"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-trakya-kalkinma-ajansi",
@@ -1447,13 +1387,8 @@
   "sart": "Edirne, Kırklareli, Tekirdağ illerinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://www.trakyaka.org.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Edirne",
-   "Kırklareli",
-   "Tekirdağ"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-guney-marmara-kalkinma-ajansi",
@@ -1466,12 +1401,8 @@
   "sart": "Balıkesir, Çanakkale illerinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://www.gmka.gov.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Balıkesir",
-   "Çanakkale"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-izmir-kalkinma-ajansi",
@@ -1484,11 +1415,8 @@
   "sart": "İzmir ilinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://www.izka.org.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "İzmir"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-guney-ege-kalkinma-ajansi",
@@ -1501,13 +1429,8 @@
   "sart": "Aydın, Denizli, Muğla illerinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://www.geka.gov.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Aydın",
-   "Denizli",
-   "Muğla"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-zafer-kalkinma-ajansi",
@@ -1520,14 +1443,8 @@
   "sart": "Afyonkarahisar, Kütahya, Manisa, Uşak illerinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://www.zafer.gov.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Afyonkarahisar",
-   "Kütahya",
-   "Manisa",
-   "Uşak"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-bursa-eskisehir-bilecik-kalkin",
@@ -1540,13 +1457,8 @@
   "sart": "Bursa, Eskişehir, Bilecik illerinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://www.bebka.org.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Bursa",
-   "Eskişehir",
-   "Bilecik"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-dogu-marmara-kalkinma-ajansi",
@@ -1559,15 +1471,8 @@
   "sart": "Kocaeli, Sakarya, Düzce, Bolu, Yalova illerinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://www.marka.org.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Kocaeli",
-   "Sakarya",
-   "Düzce",
-   "Bolu",
-   "Yalova"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-ankara-kalkinma-ajansi",
@@ -1580,11 +1485,8 @@
   "sart": "Ankara ilinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://www.ankaraka.org.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Ankara"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-mevlana-kalkinma-ajansi",
@@ -1597,12 +1499,8 @@
   "sart": "Konya, Karaman illerinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://www.mevka.org.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Konya",
-   "Karaman"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-bati-karadeniz-kalkinma-ajansi",
@@ -1615,13 +1513,8 @@
   "sart": "Zonguldak, Karabük, Bartın illerinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://www.bakka.gov.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Zonguldak",
-   "Karabük",
-   "Bartın"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-kuzey-anadolu-kalkinma-ajansi",
@@ -1634,13 +1527,8 @@
   "sart": "Kastamonu, Çankırı, Sinop illerinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://www.kuzka.gov.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Kastamonu",
-   "Çankırı",
-   "Sinop"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-orta-karadeniz-kalkinma-ajansi",
@@ -1653,14 +1541,8 @@
   "sart": "Samsun, Tokat, Çorum, Amasya illerinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://oka.gov.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Samsun",
-   "Tokat",
-   "Çorum",
-   "Amasya"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-dogu-karadeniz-kalkinma-ajansi",
@@ -1673,16 +1555,8 @@
   "sart": "Trabzon, Ordu, Giresun, Rize, Artvin, Gümüşhane illerinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://www.doka.gov.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Trabzon",
-   "Ordu",
-   "Giresun",
-   "Rize",
-   "Artvin",
-   "Gümüşhane"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-kuzeydogu-anadolu-kalkinma-aja",
@@ -1695,13 +1569,8 @@
   "sart": "Erzurum, Erzincan, Bayburt illerinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://www.kudaka.gov.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Erzurum",
-   "Erzincan",
-   "Bayburt"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-serhat-kalkinma-ajansi",
@@ -1714,14 +1583,8 @@
   "sart": "Kars, Ağrı, Iğdır, Ardahan illerinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://www.serka.gov.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Kars",
-   "Ağrı",
-   "Iğdır",
-   "Ardahan"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-firat-kalkinma-ajansi",
@@ -1734,14 +1597,8 @@
   "sart": "Malatya, Elazığ, Bingöl, Tunceli illerinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://fka.gov.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Malatya",
-   "Elazığ",
-   "Bingöl",
-   "Tunceli"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-dogu-anadolu-kalkinma-ajansi",
@@ -1754,14 +1611,8 @@
   "sart": "Van, Muş, Bitlis, Hakkari illerinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://www.daka.gov.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Van",
-   "Muş",
-   "Bitlis",
-   "Hakkari"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-ipekyolu-kalkinma-ajansi",
@@ -1774,13 +1625,8 @@
   "sart": "Gaziantep, Adıyaman, Kilis illerinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://ika.org.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Gaziantep",
-   "Adıyaman",
-   "Kilis"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-karacadag-kalkinma-ajansi",
@@ -1793,12 +1639,8 @@
   "sart": "Şanlıurfa, Diyarbakır illerinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://www.karacadag.gov.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Şanlıurfa",
-   "Diyarbakır"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-dicle-kalkinma-ajansi",
@@ -1811,14 +1653,8 @@
   "sart": "Mardin, Batman, Şırnak, Siirt illerinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://www.dika.org.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Mardin",
-   "Batman",
-   "Şırnak",
-   "Siirt"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-bati-akdeniz-kalkinma-ajansi",
@@ -1831,13 +1667,8 @@
   "sart": "Antalya, Isparta, Burdur illerinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://www.baka.gov.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Antalya",
-   "Isparta",
-   "Burdur"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-cukurova-kalkinma-ajansi",
@@ -1850,12 +1681,8 @@
   "sart": "Adana, Mersin illerinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://www.cka.org.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Adana",
-   "Mersin"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-dogu-akdeniz-kalkinma-ajansi",
@@ -1868,13 +1695,8 @@
   "sart": "Hatay, Kahramanmaraş, Osmaniye illerinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://www.dogaka.gov.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Hatay",
-   "Kahramanmaraş",
-   "Osmaniye"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-ahiler-kalkinma-ajansi",
@@ -1887,15 +1709,8 @@
   "sart": "Kırıkkale, Aksaray, Niğde, Nevşehir, Kırşehir illerinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://www.ahika.gov.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Kırıkkale",
-   "Aksaray",
-   "Niğde",
-   "Nevşehir",
-   "Kırşehir"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  },
  {
   "id": "ka-orta-anadolu-kalkinma-ajansi",
@@ -1908,12 +1723,7 @@
   "sart": "Kayseri, Sivas, Yozgat illerinde faaliyet; başvurular KAYS üzerinden",
   "takvim": "Yıllık çağrılar; açık çağrıyı ajansın sitesinden kontrol edin",
   "kaynak": "https://www.oran.org.tr",
-  "kaynak2": "",
-  "guven": "Resmi site",
-  "iller": [
-   "Kayseri",
-   "Sivas",
-   "Yozgat"
-  ]
+  "son_kontrol": "14.12.2026",
+  "su_an_kapali": false
  }
 ]
